@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/emblem.jpg" alt="WAL-KV-STORE — by LIMITLESS (Barbu Mario-Mihael)" width="100%" />
+</p>
+
 # wal-kv-store
 
 **Author:** LIMITLESS (Barbu Mario-Mihael)
