@@ -1,0 +1,57 @@
+PROPRIETARY SOURCE-AVAILABLE LICENSE — STRICT SECURITY & EVALUATION ONLY
+ALL RIGHTS RESERVED
+
+Copyright (c) 2026 LIMITLESS (Barbu Mario-Mihael). All Rights Reserved.
+
+1. OWNERSHIP & RESERVATION OF RIGHTS
+This software, source code, architecture, cryptographic specifications,
+documentation, emblems, and associated files (collectively, the "Software")
+are the exclusive intellectual property of LIMITLESS (Barbu Mario-Mihael)
+(the "Author"). This Software is NOT open-source software and is NOT
+licensed under MIT, Apache, GPL, BSD, or any permissive license. All rights
+not expressly granted in this License are strictly reserved by the Author.
+
+2. LIMITED PERMITTED USE (READ-ONLY SECURITY EVALUATION & REVIEW ONLY)
+Subject to full compliance with this License, the Author grants you a
+limited, non-exclusive, non-transferable, non-sublicensable, revocable
+right solely to:
+  (a) View, read, and inspect the source code for technical assessment,
+      security auditing, academic inspection, or recruitment evaluation;
+  (b) Clone, compile, and execute unmodified copies locally in an isolated,
+      authorized environment strictly to verify functionality and tests.
+
+3. STRICT PROHIBITIONS (WITHOUT PRIOR EXPLICIT WRITTEN CONSENT)
+Without a separate, explicit, prior written license agreement signed by
+LIMITLESS (Barbu Mario-Mihael), you are strictly prohibited from:
+  (a) Modifying, altering, patching, translating, adapting, or creating any
+      derivative works based upon the Software;
+  (b) Selling, reselling, licensing, sublicensing, renting, leasing,
+      hosting as a service (SaaS/managed service), or otherwise exploiting
+      the Software for any direct or indirect commercial purpose;
+  (c) Redistributing, republishing, mirroring, packaging, or incorporating
+      the Software (in whole or in part, in source or binary form) into any
+      third-party proprietary, internal production, or open-source project;
+  (d) Removing, obscuring, or altering any copyright, authorship
+      ("LIMITLESS (Barbu Mario-Mihael)"), or proprietary license notices;
+  (e) Using the Software for any unauthorized, unlawful, malicious, or
+      offensive purpose. Authorized defensive security research and
+      technical evaluation only.
+
+4. COMMERCIAL, AGENCY & ENTERPRISE LICENSING
+Any government agency, security organization, enterprise, or individual
+seeking rights to modify, deploy in production, integrate, or commercially
+license the Software must obtain a prior written license agreement directly
+from LIMITLESS (Barbu Mario-Mihael).
+
+5. TERMINATION
+Any violation of this License automatically and immediately terminates all
+limited evaluation rights granted herein, without prejudice to any legal
+remedies available to the Author.
+
+6. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
+THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN
+AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
